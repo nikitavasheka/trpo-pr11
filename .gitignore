@@ -1,0 +1,14 @@
+.DS_Store
+.idea/
+.vscode/
+*.log
+.env
+vendor/
+
+/data/orders.json
+/data/orders.json.lock
+/data/order-*
+
+.env.*
+*.pem
+*.key
