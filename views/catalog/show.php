@@ -1,0 +1,2 @@
+<p><a href="/catalog">← Назад в каталог</a></p>
+<article class="card"><h1><?= e($product->name) ?></h1><p>Артикул: <?= $product->id ?></p><p>Категория: <?= e($categories[$product->categoryId]->name ?? 'Без категории') ?></p><h2><?= e($product->formattedPrice()) ?> ₽</h2><p><?= $product->stock === null ? 'Остаток не указан' : ($product->stock ? 'В наличии: ' . $product->stock : 'Нет в наличии') ?></p><form method="post" action="/cart/add"><input type="hidden" name="product_id" value="<?= $product->id ?>"><button>В корзину</button></form></article>

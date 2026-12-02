@@ -1,0 +1,1 @@
+<div class="card"><h1>Заказ оформлен</h1><p>Номер заказа: <strong><?= (int)$order['id'] ?></strong></p><p>Способ доставки: <?= e($order['delivery_title']) ?></p><h2>Итого: <?= number_format($order['total'],2,',',' ') ?> ₽</h2><a class="button" href="/catalog">Вернуться в каталог</a></div>

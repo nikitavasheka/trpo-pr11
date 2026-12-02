@@ -1,0 +1,1 @@
+<section class="card"><h1>О магазине</h1><p><?= e($shop['store_name']) ?> — <?= e($shop['tagline']) ?>.</p><p>Учебный проект на PHP с архитектурой MVC.</p><a href="/catalog">Посмотреть каталог</a></section>
